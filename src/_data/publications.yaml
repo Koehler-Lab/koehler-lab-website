@@ -1,6 +1,6 @@
 # Names written exactly like this in an author list are shown in bold
 # (Koehler Lab members). Add new lab members here once.
-lab_authors: [Koehler KR, Lee J, Le P, Le PA, Le AP, Kim J, van der Valk WH, Serdy SA, Serdy S, Deakin C, Nist-Lund C, Steinhart MR, Steinhart M, Zhang J, Rabbani C, Pflum Z, Kim A, Osorio D, Gim KY, Sandoval AGW]
+lab_authors: [Koehler KR, Lee J, Le P, Le PA, Le AP, Kim J, van der Valk WH, Serdy SA, Serdy S, Deakin C, Nist-Lund C, Steinhart MR, Steinhart M, Zhang J, Rabbani C, Pflum Z, Kim A, Osorio D, Gim KY, Sandoval AGW, Jin J]
 
 pubmed: https://www.ncbi.nlm.nih.gov/myncbi/karl.koehler.1/bibliography/public/
 
@@ -23,6 +23,12 @@ papers:
     title: Derivation of elephant induced pluripotent stem cells.
     journal: bioRxiv. 2024 Mar 6:2024-03.
     url: https://doi.org/10.1101/2024.03.05.583606
+
+  - year: 2026
+    authors: Mauriac SA, Lee J, Zhang J, Jin J, Nist-Lund C, Martin CT, Von Muhlenbrock CR, O'Malley S, Chaves MG, Madison MA, Foster K, Long S, Jacobs C, Kumar SR, Ramirez S, Ichida J, Koehler KR*, Holt JR*, Géléoc GSG*
+    title: AAV-mediated exon skipping therapy for Usher syndrome, type 2A.
+    journal: Mol Ther. 2026 Jan 7;34(1):179-202.
+    url: https://doi.org/10.1016/j.ymthe.2025.09.038
 
   - year: 2024
     authors: Gopee NH, Huang N, Olabi B, Admane C, Botting RA, Foster AR, Torabi F, Winheim E, Sumanaweera D, Goh I, Miah M, Stephenson E, Tun WM, Moghimi P, Rumney B, He P, Lawrence S, Roberts K, Sidhpura K, Englebert J, Jardine L, Reynolds G, Rose A, Ganier C, Rowe V, Pritchard S, Mulas I, Fletcher J, Popescu DM, Poyner E, Dubois A, Filby A, Lisgo S, Barker RA, Park JE, Vento-Tormo R, Le PA, Serdy S, Kim J, Deakin C, Lee J, Nikolova M, Rajan N, Ballereau S, Li T, Moore J, Horsfall D, Lozada DB, O’Toole EA, Treutlein B, Bayraktar O, Kasper M, Mazin P, Gambardella L, Koehler KR*, Teichmann SA*, Haniffa M*
