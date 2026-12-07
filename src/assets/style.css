@@ -124,3 +124,14 @@ address { font-style: normal; }
   .resource { grid-template-columns: 1fr; gap: 24px; }
   .brand { font-size: 23px; }
 }
+
+/* News posts */
+.news h2 a, .news article > a { text-decoration: none; }
+.news .more { font-weight: 500; font-size: 15px; }
+.post-date { font-size: 14px; opacity: .7; margin-bottom: 6px; }
+.post-title { font-size: clamp(30px, 3.6vw, 44px); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 32px; }
+.gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.post-video { width: 100%; margin-top: 24px; background: #000; }
+.topics { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 8px; }
+.topics span { font-size: 13px; background: var(--stone); padding: 2px 12px; border-radius: 300px; }

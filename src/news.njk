@@ -7,11 +7,13 @@ permalink: /news/
   <div class="wrap">
     <h1 style="text-align:center;margin-bottom:56px">Lab News</h1>
     <div class="news">
-      {% for n in news %}
+      {% for n in collections.post | reverse %}
       <article>
-        <img src="{{ n.image | img }}" alt="" loading="lazy">
-        <h2>{{ n.title }}</h2>
-        {% if n.text %}<p>{{ n.text }}</p>{% endif %}
+        <a href="{{ n.url }}"><img src="{{ n.data.cover }}" alt="" loading="lazy"></a>
+        <p class="post-date">{{ n.date | readableDate }}</p>
+        <h2><a href="{{ n.url }}">{{ n.data.title }}</a></h2>
+        {% if n.data.excerpt or n.content %}<p>{{ n.content | striptags | truncate(140) }}</p>{% endif %}
+        <a class="more" href="{{ n.url }}">Read More</a>
       </article>
       {% endfor %}
     </div>

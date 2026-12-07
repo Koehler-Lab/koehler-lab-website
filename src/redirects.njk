@@ -1,0 +1,17 @@
+---
+# Old Squarespace addresses that now live elsewhere.
+pagination:
+  data: redirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}/index.html"
+eleventyExcludeFromCollections: true
+redirects:
+  - { from: /home, to: / }
+  - { from: /research, to: /research-1/ }
+  - { from: /research-2, to: /research-1/ }
+  - { from: /publications, to: /publications-1/ }
+---
+<!DOCTYPE html><meta charset="utf-8"><title>Redirecting…</title>
+<meta http-equiv="refresh" content="0; url={{ r.to }}"><link rel="canonical" href="{{ site.url }}{{ r.to }}">
+<a href="{{ r.to }}">This page has moved.</a>

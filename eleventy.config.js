@@ -6,6 +6,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addDataExtension("yaml", (contents) => yaml.load(contents));
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/assets");
+  eleventyConfig.addPassthroughCopy("src/media");
 
   // Use the local copy of an image when it exists in src/images,
   // otherwise fall back to the original Squarespace URL (see _data/images.yaml).
@@ -37,6 +38,10 @@ export default function (eleventyConfig) {
     return groups;
   });
 
+  eleventyConfig.addFilter("readableDate", (d) =>
+    new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
+  );
+
   eleventyConfig.addGlobalData("year", new Date().getFullYear());
 
   // Make every site link relative, so the built site works on any host,
@@ -46,11 +51,13 @@ export default function (eleventyConfig) {
     const depth = path.relative("_site", path.dirname(this.page.outputPath)).split(path.sep).filter(Boolean).length;
     const prefix = depth ? "../".repeat(depth) : "./";
     const explicitIndex = process.env.EXPLICIT_INDEX === "1";
-    return content.replace(/(href|src)="\/(?!\/)([^"]*)"/g, (m, attr, rest) => {
-      let target = rest;
+    const fix = (target) => {
       if (explicitIndex && (target === "" || target.endsWith("/"))) target += "index.html";
-      return `${attr}="${prefix}${target}"`;
-    });
+      return prefix + target;
+    };
+    return content
+      .replace(/(href|src)="\/(?!\/)([^"]*)"/g, (m, attr, rest) => `${attr}="${fix(rest)}"`)
+      .replace(/url=\/(?!\/)([^"]*)"/g, (m, rest) => `url=${fix(rest)}"`);
   });
 
   return { dir: { input: "src", output: "_site" }, markdownTemplateEngine: "njk", htmlTemplateEngine: "njk" };

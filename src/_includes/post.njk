@@ -1,0 +1,22 @@
+---
+layout: base.njk
+---
+<section class="band" style="padding-top:clamp(64px,7vw,100px)">
+  <div class="narrow">
+    <p><a href="/news/">← Lab News</a></p>
+    <p class="post-date">{{ page.date | readableDate }}</p>
+    <h1 class="post-title">{{ title }}</h1>
+    {{ content | safe }}
+    {% for v in videos %}
+    <video class="post-video" controls playsinline preload="metadata" src="{{ v }}"></video>
+    {% endfor %}
+    {% if gallery %}
+    <div class="gallery">
+      {% for g in gallery %}<a href="{{ g }}"><img src="{{ g }}" alt="" loading="lazy"></a>{% endfor %}
+    </div>
+    {% elif not videos %}
+    <img src="{{ cover }}" alt="" style="margin-top:24px">
+    {% endif %}
+    {% if topics %}<p class="topics">{% for t in topics %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+  </div>
+</section>

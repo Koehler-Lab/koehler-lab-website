@@ -10,7 +10,7 @@ merged into `main` goes live automatically in about a minute.
 |------------------------------------|----------------------------------------|
 | People (current, admin, alumni)    | `src/_data/people.yaml`                |
 | Publications, bolded lab authors   | `src/_data/publications.yaml`          |
-| News posts                         | `src/_data/news.yaml`                  |
+| News posts (one file per post)     | `src/news/YYYY-MM-DD-title.md`         |
 | Menu, address, affiliations, funders | `src/_data/site.yaml`                |
 | Home page text                     | `src/index.njk`                        |
 | Research pages                     | `src/research.njk`, `src/research/*.md`|
@@ -29,9 +29,10 @@ Page addresses match the old Squarespace ones (`/team`, `/publications-1`,
 
 ## Images
 
-`src/_data/images.yaml` lists where each image came from on Squarespace.
+`src/_data/images.yaml` lists where each page image came from on Squarespace;
+news posts still point at Squarespace URLs directly.
 Run the **Import images from Squarespace** workflow once (Actions tab → Run
-workflow) to copy them all into `src/images/`. Until then, the site loads them
+workflow) to copy every image and video into the repo and repoint the pages at the copies. Until then, the site loads them
 from Squarespace's servers.
 
 ## Working locally (optional)
