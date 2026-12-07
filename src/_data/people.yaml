@@ -1,0 +1,37 @@
+# Lab roster. To add someone: copy a block, change the fields, and put their
+# photo in src/images/people/. To move someone to alumni, cut their block from
+# "current" and paste it under "alumni" with their new position as the role.
+current:
+  - { name: "Karl Koehler, PhD", role: "Associate Professor of Otolaryngology-Head and Neck Surgery & Dermatology", photo: images/people/karl-koehler.jpg }
+  - { name: "Jiyoon Lee, PhD", role: "Senior Staff Scientist", photo: images/people/jiyoon-lee.jpg }
+  - { name: "Anh Phuong Le, PhD", role: "Research Fellow", photo: images/people/anh-phuong-le.jpg }
+  - { name: "Yosuke Mai, MD PhD", role: "Research Fellow", photo: images/people/yosuke-mai.jpg }
+  - { name: "Shoko Mai, MD PhD", role: "Research Fellow", photo: images/people/shoko-mai.jpg }
+  - { name: "Thore Schade-Mann, MD PhD", role: "Research Fellow", photo: images/people/thore-schade-mann.jpg }
+  - { name: "Hwisoo Kim, PhD", role: "Research Fellow", photo: images/people/hwisoo-kim.jpg }
+  - { name: "Lisa Diez Castro", role: "PhD Student, HMS Program in Neuroscience", photo: images/people/lisa-diez-castro.jpg }
+  - { name: "Jiahe Jin", role: "PhD Student, HMS Program in SHBT", photo: images/people/jiahe-jin.jpg }
+  - { name: "Eddy Lee", role: "Research Assistant II / Lab Manager", photo: images/people/eddy-lee.jpg }
+  - { name: "Shariqa Shaila", role: "Research Assistant I", photo: images/people/shariqa-shaila.jpg }
+  - { name: "Sydney Holton", role: "Research Assistant I", photo: images/people/sydney-holton.jpg }
+  - { name: "Tiffany Huang", role: "Research Assistant I", photo: images/people/tiffany-huang.jpg }
+  - { name: "Qianyi Ma", role: "Bioinformatician", photo: images/people/qianyi-ma.jpg }
+  - { name: "Renuka Late", role: "COACH Summer Intern", photo: images/people/renuka-late.jpg }
+admin:
+  - { name: "Amy Weinberg", role: "Senior Administrative Director, FM Kirby Neurobiology Center", photo: images/people/amy-weinberg.jpg }
+  - { name: "Karen Caballero", role: "Administrative Manager, FM Kirby Neurobiology Center", photo: images/people/karen-caballero.jpg }
+  - { name: "Sable Smith", role: "Grants Manager, FM Kirby Neurobiology Center", photo: images/people/sable-smith.jpg }
+alumni:
+  - { name: "Aaron Sandoval", role: "1st Year Resident, Johns Hopkins Dermatology Residency", photo: images/people/aaron-sandoval.jpg }
+  - { name: "Alara Ecemis", role: "Undergraduate Student, University of Michigan", photo: images/people/alara-ecemis.jpg }
+  - { name: "Camila Perea", role: "PhD Candidate, Yale University BBS Program", photo: images/people/camila-perea.jpg }
+  - { name: "CiCi Deakin", role: "", photo: images/people/cici-deakin.jpg }
+  - { name: "Daniel Osorio-Hurtado, PhD", role: "Senior Scientific Consultant, Qiagen", photo: images/people/daniel-osorio-hurtado.jpg }
+  - { name: "Jin Kim, PhD", role: "Senior Researcher, Korea Institute of Science and Technology", photo: images/people/jin-kim.jpg }
+  - { name: "Jingyuan Zhang, PhD", role: "Scientist for Content Marketing, Biocytogen", photo: images/people/jingyuan-zhang.jpg }
+  - { name: "Kelly Gim", role: "PhD Candidate, Duke University DSCB Program", photo: images/people/kelly-gim.png }
+  - { name: "Matthew Steinhart, MD PhD", role: "1st Year Resident, Indiana University School of Medicine, Department of Otolaryngology", photo: images/people/matthew-steinhart.jpg }
+  - { name: "Sarah Serdy", role: "PhD Candidate, University of Pennsylvania CAMB Program", photo: images/people/sarah-serdy.jpg }
+  - { name: "Wouter van der Valk, MD", role: "Visiting Scholar, Leiden University Medical Center", photo: images/people/wouter-van-der-valk.jpg }
+  - { name: "William Davis", role: "Lab Manager", photo: images/people/william-davis.jpg }
+  - { name: "Carl Nist-Lund", role: "Medical Student, Harvard Medical School", photo: images/people/carl-nist-lund.jpg }

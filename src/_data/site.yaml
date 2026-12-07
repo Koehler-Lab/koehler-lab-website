@@ -1,0 +1,34 @@
+title: KOEHLER LAB
+url: https://www.koehler-lab.org
+email: karl.koehler@childrens.harvard.edu
+bluesky: https://bsky.app/profile/krkoehler.bsky.social
+address:
+  - Koehler Lab
+  - Boston Children’s Hospital
+  - Center for Life Science
+  - 3 Blackfan Circle, CLS 3017.1
+  - Boston, MA 02115
+copyright: Karl R. Koehler
+nav:
+  - { label: Home, url: / }
+  - label: Research
+    url: /research-1/
+    children:
+      - { label: Overview, url: /research-1/ }
+      - { label: Sensory Organ Development, url: /sensory-organ-development/ }
+      - { label: Rare Disease Modeling & Cell and Gene Therapy, url: /rare-disease-modeling-cell-and-gene-therapy/ }
+      - { label: Bioengineering & Platform Innovation, url: /bioengineering-platform-innovation/ }
+  - { label: Team, url: /team/ }
+  - { label: Publications, url: /publications-1/ }
+  - { label: Resources, url: /resources/ }
+  - { label: News, url: /news/ }
+  - { label: Contact, url: /contact/ }
+affiliations:
+  - { name: HMS Department of Otolaryngology, img: images/logos/hms-oto.jpg, url: "https://oto.hms.harvard.edu" }
+  - { name: Harvard Stem Cell Institute, img: images/logos/hsci.jpg, url: "https://hsci.harvard.edu" }
+  - { name: FM Kirby Neurobiology Center, img: images/logos/kirby.png, url: "https://kirbyneuro.org" }
+funders:
+  - { name: NIH NIDCD, img: images/logos/nidcd.png }
+  - { name: NIH NIAMS, img: images/logos/niams.jpg }
+  - { name: Boston Children's Hospital, img: images/logos/bch.png }
+  - { name: US Department of Defense, img: images/logos/dod.png }

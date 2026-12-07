@@ -1,0 +1,23 @@
+---
+layout: base.njk
+hero: images/hero/home.jpg
+heroTall: true
+heroTitle: "HUMAN DEVELOPMENT<br>IN A DISH"
+permalink: /
+---
+<section class="band dark center">
+  <div class="narrow">
+    <h4>MAKING SENSES</h4>
+    <img src="{{ 'images/figures/organoid-platform.jpg' | img }}" alt="Diagram of the inner ear organoid differentiation platform" style="margin:32px auto 40px">
+    <h4>We use stem cells to create new tools to study human sensory organ development, function, and regeneration.</h4>
+    <p>Learn more about our organoid platform from our <a href="/research-1/">research</a>, <a href="/publications-1/">publications</a>, or <a href="/resources/">resources</a> pages.</p>
+  </div>
+</section>
+<section class="band center">
+  <div class="wrap">
+    <h3>Affiliations</h3>
+    <div class="logos" style="margin-top:40px">
+      {% for a in site.affiliations %}<a href="{{ a.url }}"><img src="{{ a.img | img }}" alt="{{ a.name }}"></a>{% endfor %}
+    </div>
+  </div>
+</section>

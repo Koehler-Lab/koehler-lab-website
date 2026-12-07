@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Team
+hero: images/hero/team.png
+heroTall: true
+permalink: /team/
+---
+{% macro roster(list) %}
+<ul class="people">
+  {% for p in list %}
+  <li>
+    <img src="{{ p.photo | img }}" alt="{{ p.name }}" loading="lazy">
+    <h3>{{ p.name }}</h3>
+    {% if p.role %}<p>{{ p.role }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endmacro %}
+<section class="band">
+  <div class="wrap">
+    <h2 class="group-title">Our Team</h2>
+    {{ roster(people.current) }}
+  </div>
+</section>
+<section class="band stone">
+  <div class="wrap">
+    <h2 class="group-title">Our Admin Support Team</h2>
+    {{ roster(people.admin) }}
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2 class="group-title">Lab Alumni</h2>
+    {{ roster(people.alumni) }}
+  </div>
+</section>

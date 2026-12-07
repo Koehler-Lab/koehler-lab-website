@@ -1,0 +1,28 @@
+---
+layout: base.njk
+title: Publications
+hero: images/hero/publications.jpg
+heroTitle: PUBLICATIONS
+permalink: /publications-1/
+---
+{% set groups = publications.papers | groupByYear %}
+<section class="band dark">
+  <div class="narrow">
+    <h4 style="text-align:center;margin-bottom:32px">Key Publications</h4>
+    <div class="key-pubs">
+      {% for k in publications.key_images %}<img src="{{ k | img }}" alt="" loading="lazy">{% endfor %}
+    </div>
+    <h4 style="text-align:center">Koehler Lab team members are highlighted in bold</h4>
+    <p style="text-align:center">For a full list of publications, visit <a href="{{ publications.pubmed }}">PubMed here</a></p>
+    <ul class="pub-years">{% for g in groups %}<li><a href="#y{{ g.year }}">{{ g.year }}</a></li>{% endfor %}</ul>
+    {% for g in groups %}
+    <details class="year" id="y{{ g.year }}"{% if loop.index <= 3 %} open{% endif %}>
+      <summary>{{ g.year }}</summary>
+      {% for p in g.papers %}
+      <p class="pub">{{ p.authors | boldLab(publications.lab_authors) | safe }}. <a href="{{ p.url }}">{{ p.title }}</a> <em>{{ p.journal }}</em>{% if p.note %} <span class="note">({{ p.note }})</span>{% endif %}</p>
+      {% endfor %}
+    </details>
+    {% endfor %}
+    <p style="margin-top:32px;font-size:14px;opacity:.8">† Lead Contact &nbsp; * Corresponding Author</p>
+  </div>
+</section>

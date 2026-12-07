@@ -1,0 +1,63 @@
+---
+layout: base.njk
+title: Research
+section: research
+hero: images/hero/research.jpg
+heroTitle: Our Work
+permalink: /research-1/
+---
+<section class="band dark">
+  <div class="narrow">
+    <h3>Applied Developmental Biology</h3>
+    <p class="lead">How do cells or groups of cells work together to build a functioning organ system in the developing body?</p>
+    <p class="lead">What are the general principles that govern organ formation?</p>
+    <p class="lead">With a sufficient understanding of these principles, to what degree can we build a new organ or stimulate the regeneration of a damaged organ?</p>
+    <p>The Koehler Lab is committed to deciphering how human sensory organs form, function and regenerate — then deploying those insights to create next-generation models and therapies. We combine stem-cell engineering, 3D organoid technologies, and translational collaborations to study how embryonic cells self-organize into complex organs, and how that process can go awry in congenital disorders.</p>
+    <p>Our mission: to build cellular “mini-organs” in a dish—from skin and hair follicles to inner-ear sensory epithelia—so that we can uncover developmental mechanisms, model rare disease, and ultimately regenerate and repair damaged human tissue.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h3 style="text-align:center;margin-bottom:48px">Core Research Interests</h3>
+    <div class="tiles">
+      <a class="tile" href="/sensory-organ-development/"><img src="{{ 'images/figures/ear-on-a-chip.png' | img }}" alt=""><h4>Sensory Organ Development</h4></a>
+      <a class="tile" href="/rare-disease-modeling-cell-and-gene-therapy/"><img src="{{ 'images/figures/embryo-development.png' | img }}" alt=""><h4>Rare Disease Modeling &amp; Cell and Gene Therapy</h4></a>
+      <a class="tile" href="/bioengineering-platform-innovation/"><img src="{{ 'images/figures/dna-disease.png' | img }}" alt=""><h4>Bioengineering &amp; Platform Innovation</h4></a>
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="narrow">
+    <h4>Our Lab’s Unique Strengths</h4>
+    <ul>
+      <li><strong>Human-first organoid systems:</strong> Our organoids are derived from human pluripotent stem cells, making them directly relevant to human development, disease, and therapy (rather than relying solely on animal models).</li>
+      <li><strong>Sensory organ focus + skin/craniofacial intersection:</strong> We study organs of sensation (inner ear, tactile skin) and structures of the head/face—an integrated suite that spans foundational biology to translational repair.</li>
+      <li><strong>Translation-ready mindset:</strong> By tightly integrating basic developmental biology with translational goals, our work aims to move efficiently from modelling rare disorders to testing regenerative treatments.</li>
+      <li><strong>Clinical &amp; institutional connectivity:</strong> Located at Boston Children’s Hospital and affiliated with Harvard Medical School, we collaborate closely with clinician-scientists and have access to patient samples, disease cohorts, and therapeutic pipelines.</li>
+      <li><strong>Team &amp; culture:</strong> We value imaginative science, rigorous quantitative tools, reproducible engineering, and open-access publishing. We welcome students, post-docs and collaborators who are excited about building next-gen organ systems in dish.</li>
+    </ul>
+    <h4 style="margin-top:48px">Impact &amp; Future Directions</h4>
+    <p>Our lab has contributed to seminal work: generating hair-bearing human skin organoids from PSCs; deriving inner-ear sensory epithelia in vitro; publishing atlases of developing prenatally-derived human skin from our organoid systems.</p>
+    <p>Looking ahead, we are focusing on:</p>
+    <ul>
+      <li>Accelerating maturation of organoids toward post-developmental and adult-like states</li>
+      <li>Embedding vascular, immune and microenvironmental components to approximate true human tissues</li>
+      <li>Grafting and repair studies in preclinical models (for skin, sensory epithelia)</li>
+      <li>High-throughput screening in organoids for disease modelling and therapy discovery</li>
+      <li>Exploring regenerative approaches that derive directly from our organoid systems (cell, tissue, organ replacement)</li>
+    </ul>
+    <p>We invite partnerships, trainees and funding teams to join us in this journey of rebuilding human sensory and skin systems from the bottom-up.</p>
+  </div>
+</section>
+
+<section class="band center">
+  <div class="wrap">
+    <h3>FUNDING</h3>
+    <p>We are grateful to our funders for supporting our work!</p>
+    <div class="logos" style="margin-top:40px">
+      {% for f in site.funders %}<img src="{{ f.img | img }}" alt="{{ f.name }}">{% endfor %}
+    </div>
+  </div>
+</section>

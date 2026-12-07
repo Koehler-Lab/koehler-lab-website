@@ -1,0 +1,172 @@
+# Names written exactly like this in an author list are shown in bold
+# (Koehler Lab members). Add new lab members here once.
+lab_authors: [Koehler KR, Lee J, Le P, Le PA, Le AP, Kim J, van der Valk WH, Serdy SA, Serdy S, Deakin C, Nist-Lund C, Steinhart MR, Steinhart M, Zhang J, Rabbani C, Pflum Z, Kim A, Osorio D, Gim KY, Sandoval AGW]
+
+pubmed: https://www.ncbi.nlm.nih.gov/myncbi/karl.koehler.1/bibliography/public/
+
+key_images:
+  - images/pubs/key-1.jpg
+  - images/pubs/key-2.jpg
+  - images/pubs/key-3.jpg
+  - images/pubs/key-4.jpg
+
+# Newest first. To add a paper, copy one block and paste it at the top of
+# its year. "year: Preprint" puts it in the Preprints group.
+papers:
+  - year: Preprint
+    authors: Zhang J, van der Valk WH, Steinhart MR, Nist-Lund C, Lee J, Koehler KR*
+    title: A simplified method for generating inner ear organoids from pluripotent stem cells.
+    journal: Protocol Exchange.
+    url: https://protocolexchange.researchsquare.com/article/pex-1708/v1
+  - year: Preprint
+    authors: Appleton E, Hong K, Rodríguez-Caycedo C, Tanaka Y, Ashkenazy-Titelman A, Bhide K, Rasmussen-Ivey C, Ambriz-Pena X, Korover N, Bai H, Quieroz A, Nelson J, Rathod G, Knox G, Morgan M, Malviya N, Zhang K, McNutt B, Kehler J, Kowalczyk A, Bow A, McLendon B, Cantarel B, James M, Mason ME, Gray C, Koehler KR, Pearson V, Lamm B, Church G, Hysolli E*
+    title: Derivation of elephant induced pluripotent stem cells.
+    journal: bioRxiv. 2024 Mar 6:2024-03.
+    url: https://doi.org/10.1101/2024.03.05.583606
+
+  - year: 2024
+    authors: Gopee NH, Huang N, Olabi B, Admane C, Botting RA, Foster AR, Torabi F, Winheim E, Sumanaweera D, Goh I, Miah M, Stephenson E, Tun WM, Moghimi P, Rumney B, He P, Lawrence S, Roberts K, Sidhpura K, Englebert J, Jardine L, Reynolds G, Rose A, Ganier C, Rowe V, Pritchard S, Mulas I, Fletcher J, Popescu DM, Poyner E, Dubois A, Filby A, Lisgo S, Barker RA, Park JE, Vento-Tormo R, Le PA, Serdy S, Kim J, Deakin C, Lee J, Nikolova M, Rajan N, Ballereau S, Li T, Moore J, Horsfall D, Lozada DB, O’Toole EA, Treutlein B, Bayraktar O, Kasper M, Mazin P, Gambardella L, Koehler KR*, Teichmann SA*, Haniffa M*
+    title: A prenatal skin atlas reveals immune regulation of human skin morphogenesis.
+    journal: Nature 635, 679–689 (2024).
+    url: https://www.nature.com/articles/s41586-024-08002-x
+  - year: 2024
+    authors: Sahu S*, Sahoo S, Sullivan T, O’Sullivan TN, Turan S, Albaugh ME, Burkett S, Tran B, Salomon DS, Kozlov SV, Koehler KR, Jolly MK, Sharan SK*
+    title: Spatiotemporal modulation of growth factors directs the generation of multilineage mouse embryonic stem cell-derived mammary organoids.
+    journal: Developmental Cell (2024).
+    url: https://www.sciencedirect.com/science/article/pii/S1534580723006536
+
+  - year: 2023
+    authors: Sandoval AGW, Gim KY, Huang J, Koehler KR*
+    title: Applications of Human Pluripotent Stem Cell-Derived Skin Organoids in Dermatology.
+    journal: J. Investig. Dermatol. 143, 1872–1876 (2023).
+    url: https://www.jidonline.org/article/S0022-202X(23)02500-9/fulltext
+  - year: 2023
+    authors: Steinhart MR, van der Valk WH, Osorio D, Serdy SA, Zhang J, Nist-Lund C, Sun L, Lee J*, Koehler KR*
+    title: Mapping oto-pharyngeal development in a human inner ear organoid model.
+    journal: Development 150 (2023).
+    url: https://journals.biologists.com/dev/article/150/19/dev201871/330784/Mapping-oto-pharyngeal-development-in-a-human
+  - year: 2023
+    authors: Doda D, Jimenez SA, Rehrauer H, Carreño JF, Valsamides V, Di Santo S, Widmer HR, Edge A, Locher H, van der Valk WH, Zhang J, Koehler KR, Roccio M*
+    title: Human pluripotent stem cells-derived inner ear organoids recapitulate otic development in vitro.
+    journal: Development 150 (2023).
+    url: https://journals.biologists.com/dev/article-abstract/150/19/dev201865/330783/Human-pluripotent-stem-cell-derived-inner-ear
+  - year: 2023
+    authors: van der Valk WH, van Beelen ESA, Steinhart MR, Nist-Lund C, Osorio D, de Groot JCMJ, Sun L, van Benthem PPG, Koehler KR*, Locher H*
+    title: A single-cell level comparison of human inner ear organoids with the human cochlea and vestibular organs.
+    journal: Cell Rep. 2023;42(6):112623. PMID 37289589.
+    url: https://www.cell.com/cell-reports/fulltext/S2211-1247(23)00634-4
+  - year: 2023
+    authors: Tang PC, Chen L, Singh S, Groves AK, Koehler KR*, Liu XZ, Nelson RF†*
+    title: Early Wnt signaling activation promotes inner ear differentiation via cell caudalization in mouse stem cell-derived organoids.
+    journal: Stem Cells (2023).
+    url: https://doi.org/10.1093/stmcls/sxac071
+
+  - year: 2022
+    authors: Le P, Kim J, Koehler KR†*
+    title: The mechanical forces shaping our senses.
+    journal: Development. 2022 April, dev197947.
+    url: https://journals.biologists.com/dev/article-abstract/149/7/dev197947/274906/The-mechanical-forces-that-shape-our-senses
+  - year: 2022
+    authors: Lee J, van der Valk WH, Serdy SA, Deakin C, Kim J, Le AP, Koehler KR†*
+    title: Generation and characterization of hair-bearing skin organoids from human pluripotent stem cells.
+    journal: Nature Protocols. 2022 May, 1266–1305.
+    url: https://rdcu.be/cJEQl
+  - year: 2022
+    authors: Tang PC*, Chen L, Singh S, Groves AK, Koehler KR, Liu XZ, Nelson R†*
+    title: Wnt signaling promotes cell caudalization and inner ear differentiation in mouse stem cell-derived organoids.
+    journal: Stem Cells, 2022.
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3885986
+  - year: 2022
+    authors: Nist-Lund C, Kim J, Koehler KR†*
+    title: Advancements in inner ear development, regeneration, and repair through otic organoids.
+    journal: Current Opinion in Genetics & Development. 2022 July, 101954.
+    url: https://www.sciencedirect.com/science/article/pii/S0959437X22000636
+
+  - year: 2021
+    authors: Lee J, Koehler KR†*
+    title: "Skin organoids: A new human model for developmental and translational research."
+    journal: Exp Dermatol. 2021 Apr;30(4):613-620. PMID 33507537.
+    url: https://www.ncbi.nlm.nih.gov/pubmed/33507537/
+  - year: 2021
+    authors: Nourbakhsh A, Colbert BM, Nisenbaum E, El-Amraoui A, Dykxhoorn DM, Koehler KR, Chen ZY, Liu XZ
+    title: "Stem Cells and Gene Therapy in Progressive Hearing Loss: the State of the Art."
+    journal: J Assoc Res Otolaryngol. 2021 Apr;22(2):95-105. PMID 33507440.
+    url: https://www.ncbi.nlm.nih.gov/pubmed/33507440/
+  - year: 2021
+    authors: van der Valk WH, Steinhart MR, Zhang J, Koehler KR†*
+    title: "Building inner ears: recent advances and future challenges for in vitro organoid systems."
+    journal: Cell Death Differ. 2021 Jan;28(1):24-34. PMID 33318601.
+    url: https://www.ncbi.nlm.nih.gov/pubmed/33318601/
+
+  - year: 2020
+    authors: Arkenberg MR, Dimmitt NH, Johnson HC, Koehler KR, Lin CC
+    title: Dynamic Click Hydrogels for Xeno-Free Culture of Induced Pluripotent Stem Cells.
+    journal: Adv Biosyst. 2020 Nov;4(11):e2000129. PMID 32924337.
+    url: https://www.ncbi.nlm.nih.gov/pubmed/32924337/
+  - year: 2020
+    authors: Lee J, Rabbani C, Gao H, Steinhart M, Woodruff BW, Pflum Z, Kim A, Heller S, Liu Y, Shipchandler TZ, Koehler KR†*
+    title: Hair-bearing human skin generated entirely from pluripotent stem cells.
+    journal: Nature, 2020, June.
+    url: https://doi.org/10.1038/s41586-020-2352-3
+
+  - year: 2019
+    authors: Tang PC, Alex AL, Nie J, Lee J, Roth AA, Booth KT, Koehler KR, Hashino E, Nelson R
+    title: Defective Tmprss3-associated hair cell degeneration in inner ear organoids.
+    journal: Stem Cell Reports 13, 147-162.
+    url: https://www.sciencedirect.com/science/article/pii/S221367111930181X
+
+  - year: 2018
+    authors: Lee J, Boescke R, Tang PC, Hartman BH, Heller S, Koehler KR†*
+    title: Hair follicle development in mouse pluripotent stem cell-derived skin organoids.
+    journal: Cell Reports 22, 242-254.
+    note: Highlighted in Nature and on NPR's Science Friday
+    url: http://www.cell.com/cell-reports/fulltext/S2211-1247(17)31803-X
+
+  - year: 2017
+    authors: Koehler KR†*, Nie J, Longworth-Mills E, Liu XP, Lee J, Holt JR, Hashino E*
+    title: Generation of inner ear organoids with functional hair cells from human pluripotent stem cells.
+    journal: Nature Biotechnology 480, 547.
+    note: Cover Image; highlighted in NBT News and Views and Cell Stem Cell Previews
+    url: https://www.nature.com/articles/nbt.3840
+  - year: 2017
+    authors: Nie J, Koehler KR, Hashino E
+    title: Directed Differentiation of Mouse Embryonic Stem Cells Into Inner Ear Sensory Epithelia in 3D Culture.
+    journal: Methods in Molecular Biology 1597, 67-83.
+    url: https://www.ncbi.nlm.nih.gov/pubmed/28361311
+
+  - year: 2016
+    authors: DeJonge RE, Liu XP, Deig CR, Heller S, Koehler KR*, Hashino E*
+    title: Modulation of Wnt signaling enhances inner ear organoid development in 3D culture.
+    journal: PLoS One, 11(9), e0162508.
+    url: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0162508
+  - year: 2016
+    authors: Liu XP, Koehler KR, Mikosz AM, Hashino E, Holt JR
+    title: Functional development of mechanosensitive hair cells in stem cell-derived organoids parallels native vestibular hair cells.
+    journal: Nature Communications, 7, 11508.
+    url: https://www.nature.com/articles/ncomms11508
+
+  - year: 2015
+    authors: Shimomura A, Patel D, Wilson SM, Koehler KR, Khanna R, Hashino E
+    title: Tlx3 promotes glutamatergic neuronal subtype specification through direct interactions with the chromatin modifier CBP.
+    journal: PLoS One 10(8):e0135060.
+    url: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0135060
+
+  - year: 2014
+    authors: Koehler KR*, Hashino E*
+    title: 3D mouse embryonic stem cell culture for generating inner ear organoids.
+    journal: Nature Protocols 9(6):1229–1244.
+    note: Cover Image
+    url: https://www.nature.com/articles/nprot.2014.100
+
+  - year: 2013
+    authors: Koehler KR*, Mikosz AM, Molosh AI, Patel D, Hashino E*
+    title: Generation of inner ear sensory epithelia in a defined 3D culture.
+    journal: Nature 500(7461):217-221.
+    note: Highlighted in Cell, BioTechniques, 8-Star F1000 recommendation, and Nature Neuroscience’s NeuroPod
+    url: https://www.nature.com/articles/nature12298
+
+  - year: 2011
+    authors: Koehler KR, Tropel P, Theile JW, Kondo T, Cummins TR, Viville S, Hashino E
+    title: Extended passaging increases the efficiency of neural differentiation of induced pluripotent stem cells.
+    journal: BMC Neuroscience 12(1):82-95.
+    url: https://bmcneurosci.biomedcentral.com/articles/10.1186/1471-2202-12-82

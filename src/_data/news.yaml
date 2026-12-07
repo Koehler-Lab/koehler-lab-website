@@ -1,0 +1,22 @@
+# Newest first. To post news: copy a block to the top, add a photo to
+# src/images/news/, and write one or two sentences.
+- { title: "Phuong’s Phantastic Poster at CSHL", image: images/news/phuong-poster-cshl.jpg, text: "The Lab hits up CSHL where boss gives a talk and Phuong wins best poster!" }
+- { title: "Secret Santa 2025", image: images/news/secret-santa-2025.jpg, text: "Secret Santa 2025! Who got the best present?" }
+- { title: "2025 Annual Jack-O-Lantern Winner (Pump-Seq)", image: images/news/jack-o-lantern-2025.jpg, text: "The Koehler Lab (Pump-Seq) wins the 2025 Jack-O-Lantern Spectacular!" }
+- { title: "2025 RA Symposium", image: images/news/ra-symposium-2025.jpg, text: "Shariqa and Sydney hit up the 2025 RA symposium!" }
+- { title: "EMBL 2025", image: images/news/embl-2025.jpg, text: "Karl and Jiyoon take on EMBL 2025" }
+- { title: "Lab Hike!", image: images/news/lab-hike.jpg, text: "Another Lab Hike for the books! Ft. THE HIKING CUCUMBER" }
+- { title: "Happy Birthday Yosuke Sensei!", image: images/news/yosuke-birthday.jpg, text: "Happy Birthday Yosuke Sensei!" }
+- { title: "IEB 2025", image: images/news/ieb-2025.jpg, text: "Thore runs into Wouter at the 2025 IEB meeting!" }
+- { title: "Happy 10th Anniversary to the Koehler Lab", image: images/news/10th-anniversary.jpg, text: "The Koehler Lab has existed for 10 years now!!" }
+- { title: "Happy Birthday Jiyoon + Lab Hike", image: images/news/jiyoon-birthday-hike.jpg, text: "Happy Birthday to our AMAZING JIYOON LEE! We also had another successful lab hike!" }
+- { title: "Goodbye Camila! Yale is getting a good one", image: images/news/goodbye-camila.jpg, text: "Goodbye Camila! Congrats for getting into Yale!! We will miss you!!" }
+- { title: "Goodbye Jiahe? We will see you around at HMS!", image: images/news/goodbye-jiahe.jpg, text: "Goodbye RA Jiahe! Congrats on getting into Harvard SHBT! PhD Candidate Jiahe returns?" }
+- { title: "Happy 40th Birthday Boss!", image: images/news/karl-40th.jpg, text: "Happy 40th Birthday to our awesome Boss!" }
+- { title: "Double Birthday!", image: images/news/double-birthday.jpg, text: "Happy Birthday to the Inner Ear Team Boys Lil Carl and Jiahe!" }
+- { title: "Lab outing - Frisbee and model plane edition", image: images/news/frisbee-outing.jpg, text: "We head over to the Roberto Clemente Field for some frisbee and plane flying! Also got some Matcha from Cafe Maiko again." }
+- { title: "Goodbye Jin! Have Fun in Korea", image: images/news/goodbye-jin.jpg, text: "Goodbye Jin! Have fun at KIST Professor :D" }
+- { title: "Lab Exercise and Secret Matcha", image: images/news/secret-matcha.jpg, text: "Operation get boss to buy Matcha is a success!" }
+- { title: "Do or DONUT. There is no try.", image: images/news/donuts.png, text: "Koehler Lab brings DONUTS for this week’s Kirby Snacks!" }
+- { title: "Happy Late Birthday Phuong!", image: images/news/phuong-birthday.jpg, text: "Happy Late Birthday Phuong! Welcome to the “Forever 25” club!" }
+- { title: "Lab Outing - Bowling Edition", image: images/news/bowling-outing.jpg, text: "" }
