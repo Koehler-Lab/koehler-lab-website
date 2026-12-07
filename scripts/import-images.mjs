@@ -14,7 +14,7 @@ async function download(url, dest) {
   if (fs.existsSync(dest)) return true;
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   if (url.endsWith(".m3u8")) {
-    try { execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", url, "-c", "copy", "-movflags", "+faststart", dest]); got++; return true; }
+    try { execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", url, "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-movflags", "+faststart", dest]); got++; return true; }
     catch { console.error(`FAILED video ${url}`); failed++; return false; }
   }
   const res = await fetch(url.includes("?") ? url : url + "?format=1500w");
@@ -51,4 +51,5 @@ for (const file of files) {
   fs.writeFileSync(file, text);
 }
 console.log(`${got} downloaded, ${failed} failed`);
-if (failed) process.exit(1);
+// Keep what did download; failed items stay pointed at Squarespace and can be retried.
+if (failed) console.log(`::warning::${failed} file(s) could not be copied; re-run this job to retry them.`);
